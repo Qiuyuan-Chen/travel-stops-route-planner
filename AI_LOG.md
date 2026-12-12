@@ -1,33 +1,29 @@
 # AI use log
 
-This log covers the planning and implementation sessions for Travel Stops and Route Planner. The application itself does not call an AI model.
+## October 17, 2026 · Topic ideas · ChatGPT
 
-## 2026-10-17 · Pre-proposal ideas · ChatGPT
+I asked for photography and travel ideas. I chose a day planner so I could compare different routes through the same places.
 
-I asked for project ideas related to photography and travel and for short descriptions in everyday English. I kept the idea of finding attractions and restaurants and deciding which to visit first. I narrowed the question to visiting order because I could compare two approaches on the same places without needing travel-time data.
+## December 8, 2026 · Proposal · ChatGPT and Codex
 
-## 2026-12-08 · Requirements and proposal · ChatGPT / Codex
+I asked for help outlining the proposal. I narrowed the scope to Ann Arbor and used straight-line distances since the data lacked travel times.
 
-I asked the model to explain the updated assignment, including the AI log, and help write the proposal and check-in. I chose Ann Arbor and kept OpenStreetMap, exhaustive search and nearest neighbor. The progress description was limited to the outline and the next data-loading step because there was no running planner yet.
+## December 8, 2026 · Project setup · Codex
 
-## 2026-12-08 · Repository and scope · Codex
+I asked for a GitHub outline and a review of the rubric. I kept the comparison between exhaustive search and nearest neighbor to explore when the faster method gives a longer route.
 
-I asked the model to create the GitHub repository, put the outline in the README and compare the A and A− requirements. I chose an A− target with a focus on a precise contract and tests that could detect a wrong algorithm. I asked to defer the implementation until a later session.
+## December 12, 2026 · Implementation and revisions · Codex
 
-## 2026-12-12 · Implementation, evaluation and packaging · Codex
+I used Codex to generate Python code for data cleaning, route planning and the Streamlit interface, along with tests and documentation. I kept the nine-stop cutoff to limit search time. The ramen test was revised because a match can come from the name or the cuisine.
 
-I asked Codex to implement the project using course methods, save it locally, test it and upload the repository files. Codex generated the Python modules, data queries, Streamlit interface, tests and documentation and ran the checks. The implementation uses a dictionary graph, a set of unvisited IDs and recursive search. The fixed start and open end give both solvers the same problem. The nine-stop cap limits the factorial work. The snapshot and background map were built from actual Overpass responses so the app could run offline.
+## December 12, 2026 · Web interface · Codex
 
-During testing, Codex replaced the route selector with radio buttons because the Streamlit test runner could not replay the original control. An early UI test incorrectly assumed that every ramen match would contain the word in the cuisine field. The revised test checks both a name match and a cuisine match. Codex also temporarily substituted greedy for the exact method in a separate test process and verified that the four-stop counterexample failed. The submitted solver retains the exhaustive search.
+I asked for a public demo. Codex built a browser version using the same Python algorithms. I kept the side-by-side maps to show where the routes diverge.
 
-## 2026-12-12 · Public link and interactive demo · Codex
+## December 12, 2026 · Walkthrough · Codex
 
-I asked Codex to make the repository public and provide a link that the teaching team could open and that I could use to record my demonstration. Codex added the GitHub Pages interface, including the map, side-by-side comparison and a button to run the falsification test. I kept the local Streamlit app for offline use. The web interface uses Pyodide to reuse the Python search and route methods so that both versions use the same rules. Codex checked the public clone and exercised the browser interface, including an actual pytest run.
+I asked Codex to record the demo and outline a timed script. I recorded my own narration, using the four-stop example to explain why the test matters.
 
-## 2026-12-12 · Demo recording and narration outline · Codex
+## December 12, 2026 · Final checks · Codex
 
-I asked Codex to record the public planner and draft a timed English script. I used the screen recording and followed the outline when I recorded my own narration. The ramen search shows how the planner matches a place by cuisine. The five-stop example shows why choosing the nearest stop first can make the whole trip longer. I kept the four-stop test in the demo so viewers can see the specific condition that would disprove the shortest-route claim.
-
-## 2026-12-12 · Final checks · Codex
-
-I asked Codex to review my narrated video and check the submission against the final instructions. I kept my original recording because the explanation and the test result were clear. Codex cloned the public repository into an empty folder, installed the dependencies, loaded all 384 places and ran the 31 tests. It also checked the local Streamlit app and the public demo. A separate run that replaced exhaustive search with nearest neighbor in memory failed the four-stop test as expected. These checks required no changes to the algorithms.
+I asked Codex to check the video, verify the setup and summarize this log. The narration was clear, so I kept the original video. All 31 tests passed in a fresh clone. Codex put the repository link in a PDF for Canvas.
