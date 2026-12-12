@@ -1,29 +1,31 @@
 # AI use log
 
-## October 17, 2026 · Topic ideas · ChatGPT
+These questions summarize my sessions with ChatGPT and Codex.
 
-I asked for photography and travel ideas. I chose a day planner so I could compare different routes through the same places.
+## October 17, 2026 · What could I do with travel data?
 
-## December 8, 2026 · Proposal · ChatGPT and Codex
+I chose a day planner from the topic ideas because I could compare two ways to order the same stops.
 
-I asked for help outlining the proposal. I narrowed the scope to Ann Arbor and used straight-line distances since the data lacked travel times.
+## December 8, 2026 · What belongs in the proposal?
 
-## December 8, 2026 · Project setup · Codex
+I used the proposal outline and limited the project to Ann Arbor. The coordinates support distance estimates, so I left out driving times.
 
-I asked for a GitHub outline and a review of the rubric. I kept the comparison between exhaustive search and nearest neighbor to explore when the faster method gives a longer route.
+## December 8, 2026 · How should I organize the project?
 
-## December 12, 2026 · Implementation and revisions · Codex
+I used the repository outline to plan the route comparison and a test that could catch an incorrect result.
 
-I used Codex to generate Python code for data cleaning, route planning and the Streamlit interface, along with tests and documentation. I kept the nine-stop cutoff to limit search time. The ramen test was revised because a match can come from the name or the cuisine.
+## December 12, 2026 · How should the planner work?
 
-## December 12, 2026 · Web interface · Codex
+I used AI-generated code for the data, route algorithms, Streamlit app and tests, along with documentation. I kept the nine-stop limit because the number of routes grows quickly. The revised ramen test checks both names and cuisines.
 
-I asked for a public demo. Codex built a browser version using the same Python algorithms. I kept the side-by-side maps to show where the routes diverge.
+## December 12, 2026 · How can someone try it online?
 
-## December 12, 2026 · Walkthrough · Codex
+I kept the AI-generated web interface with side-by-side maps so visitors can compare routes without installing Python.
 
-I asked Codex to record the demo and outline a timed script. I recorded my own narration, using the four-stop example to explain why the test matters.
+## December 12, 2026 · What should the video show?
 
-## December 12, 2026 · Final checks · Codex
+I used the screen recording and timed script from Codex to explain the route comparison and test. I recorded my own narration.
 
-I asked Codex to check the video, verify the setup and summarize this log. The narration was clear, so I kept the original video. All 31 tests passed in a fresh clone. Codex put the repository link in a PDF for Canvas.
+## December 12, 2026 · Is the project ready to submit?
+
+I used the video review and fresh installation check to verify the demo. All 31 tests passed. I kept the original video and used a PDF for the repository link because Canvas accepts file uploads.
