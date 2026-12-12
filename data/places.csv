@@ -1,0 +1,385 @@
+place_id,name,category,lat,lon,cuisine,address
+way/1289244244,'42E Plaza,Park,42.2928382,-83.714928,,
+way/298602522,A+ Wagyu BBQ,Restaurant,42.2983308,-83.7208478,korean,1759 Plymouth Road
+way/381532658,Achilles Coney Restaurant,Restaurant,42.245415,-83.6986143,"american, greek, mexican",3075 Packard Road
+way/621734158,Ahmo's Gyros & Deli,Restaurant,42.2853886,-83.7810174,,
+relation/21323669,Allmendinger Park,Park,42.2665818,-83.7570016,,655 Pauline Boulevard
+node/14363987898,Alloush Grill,Restaurant,42.279461,-83.7480813,mediterranean,106 East Liberty Street
+node/4995373012,aMa Bistro,Restaurant,42.2798054,-83.7406705,"american, italian, albanian",215 South State Street
+node/4176670447,Amadeus,Restaurant,42.280353,-83.7475495,"polish, hungarian",122 East Washington Street
+way/1078287250,Ann Arbor Art Center,Gallery,42.2793968,-83.7495634,,117 West Liberty Street
+way/368014066,Ann Arbor Hands-On Museum,Museum,42.2817563,-83.7464291,,220 East Ann Street
+node/2906054423,Anna's House,Restaurant,42.2443149,-83.7417749,breakfast,445 East Eisenhower Parkway
+node/3268756978,Anthony's Gourmet Pizza,Restaurant,42.2955658,-83.7803044,pizza,
+node/10820196757,Anthony's Pizza,Restaurant,42.257825,-83.7281105,"pizza, italian",1924 Packard Street
+way/442876121,Applebee's,Restaurant,42.2468755,-83.7605725,american,
+way/457106335,Applebee's,Restaurant,42.3075066,-83.6915287,american,2310 Green Road
+relation/8884708,Argo Park & Nature Area,Park,42.2960772,-83.7422481,,750 Longshore Drive
+node/4811828091,Argus Museum,Museum,42.277683,-83.7545686,,525 West William Street
+node/5018488428,Arirang,Restaurant,42.2419051,-83.7701852,korean,3135 Oak Valley Drive
+way/441966479,Aroma Indian Cuisine,Restaurant,42.2793895,-83.7508375,"indian, indonesian, chinese",221 West Liberty Street
+node/4958401109,Asian Legend,Restaurant,42.2777316,-83.7424327,"chinese, taiwanese, sichuanese",516 East William Street
+node/4935570672,Aventura,Restaurant,42.2803277,-83.7465775,"tapas, spanish",216 East Washington Street
+node/2760098975,Azalea,Restaurant,42.2789974,-83.7488367,"japanese, peruvian",312 South Main Street
+way/277376052,Baba Dari,Restaurant,42.2717066,-83.7410543,mediterranean,
+way/458848405,Bader Park,Park,42.2634101,-83.7037013,,2765 Bedford Road
+relation/6788967,Bandemer Park,Park,42.2992632,-83.7441151,,1300 Lake Shore Drive
+node/11945639757,Bandito's,Restaurant,42.3054396,-83.6946472,mexican,3399 Plymouth Road
+node/10537871410,Bao Space,Restaurant,42.2826017,-83.7486244,chinese,205 North Main Street
+node/3889499302,Baobao Asian Eatery,Restaurant,42.2565548,-83.6922569,chinese,3365 Washtenaw Avenue
+way/459096092,Baxter Park,Park,42.2985003,-83.6937955,,3299 Baxter Road
+node/13970667747,bb.q Chicken,Restaurant,42.2785288,-83.7807654,"korean, chicken",322 South Maple Road
+way/225271886,Beckley Park,Park,42.2947839,-83.7399533,,500 Argo Drive
+way/459270429,Belize Park,Park,42.2886223,-83.7536769,,742 Fountain Street
+node/4399006974,Bell's Diner,Restaurant,42.2733222,-83.7764554,"american, korean",2167 West Stadium Boulevard
+node/3475907227,Benny's Family Dining,Restaurant,42.2585733,-83.7376745,,1952 South Industrial Highway
+node/5367233599,Bewon,Restaurant,42.3042539,-83.6913587,korean,3574 Plymouth Road
+node/13900141067,Beyond Juicery + Eatery,Restaurant,42.2549289,-83.6900778,,3500 Washtenaw Avenue
+node/9403993529,Beyond Juicery + Eatery,Restaurant,42.2748492,-83.7329201,,
+node/3908803747,Bigalora,Restaurant,42.2563511,-83.6990341,italian,3050 Washtenaw Avenue
+node/2760098969,Black Pearl,Restaurant,42.2794671,-83.7487946,,300 South Main Street
+node/9905975063,Blue Nile Ethiopian,Restaurant,42.2805508,-83.7463492,ethiopian,221 East Washington Street
+way/457786034,Bob Evans,Restaurant,42.2526189,-83.6800449,american,2411 Carpenter Road
+node/11982473187,Bodega Bros,Restaurant,42.2788391,-83.7400136,,715 North University Avenue
+node/12710863588,Bonchon,Restaurant,42.2537416,-83.7522099,,
+node/2760098968,Bora Bora Smoothie Cafe,Restaurant,42.2793785,-83.7484345,,303 South Main Street
+node/5173655313,Broadway Cafe,Restaurant,42.2907098,-83.7371069,"korean, sandwich",1139 Broadway Street
+way/459799480,Broadway Park,Park,42.2875358,-83.7403583,,600 Broadway Street
+way/685726028,Broadway Park West,Park,42.2894643,-83.7437689,,
+way/394889906,Bromley Park,Park,42.3068464,-83.7054011,,2785 Briarcliff Street
+way/288237929,Brookside Park,Park,42.2432031,-83.7192886,,3001 Stone School Road
+node/14363815078,BTB Buritto,Restaurant,42.2747802,-83.7348137,,
+way/339695056,Buffalo Wild Wings,Restaurant,42.2417791,-83.7361987,wings,3150 Boardwalk Drive
+way/44809413,Buhr Park,Park,42.2485059,-83.7105717,,2751 Packard Road
+relation/6782088,Burns Park,Park,42.2658055,-83.7281751,,1300 Baldwin Avenue
+relation/6799647,Burr Oak Park,Park,42.2756529,-83.7881547,,601 Burr Oak Drive
+node/4787322462,Cafe Felix,Restaurant,42.280249,-83.7487584,,204 South Main Street
+way/1278920713,California Pizza Kitchen,Restaurant,42.24054,-83.7449406,pizza,870 Briarwood Circle
+node/5007708559,Cantina,Restaurant,42.2748283,-83.7348227,mexican,1140 South University Avenue
+node/3077164777,Cardamom,Restaurant,42.2985838,-83.7214542,indian,1739 Plymouth Road
+way/485228245,Casa Dominick's,Restaurant,42.2731503,-83.7387121,italian,812 Monroe Street
+way/639118285,Casey's Tavern,Restaurant,42.2878257,-83.7443569,,
+way/299044531,Casey’s Tavern East,Restaurant,42.3046217,-83.6958075,american,2000 Commonwealth Boulevard
+node/4438533904,Chan's Garden,Restaurant,42.2736918,-83.7776868,chinese,2265 West Liberty Street
+node/12896029117,Chapala Mexican Restaurant,Restaurant,42.2827916,-83.7486365,mexican,211 North Main Street
+node/4437933858,Chela's Restaurant & Taqueria,Restaurant,42.2740514,-83.7794144,mexican,693 South Maple Road
+way/383453099,Chick N' Seafood Spot,Restaurant,42.2448046,-83.6957373,"chicken, seafood",3220 Packard Road
+way/191023314,Chili's,Restaurant,42.2559352,-83.6867497,tex-mex,3795 Washtenaw Avenue
+node/6240298889,Chopsticks,Restaurant,42.2467942,-83.756974,,
+way/393917965,Churchill Downs Park,Park,42.25504,-83.7739323,,2106 Steeplechase Drive
+way/27785574,Cloverdale Park,Park,42.3059289,-83.7375022,,549 Cloverdale Road
+way/222485470,Cobblestone Farm,Museum,42.2455971,-83.710584,,2781 Packard Road
+way/1051919735,Community Food Forest at Leslie Park,Garden,42.3077662,-83.7272458,,
+way/260645637,Community Gardens,Garden,42.2581737,-83.7629601,,
+node/2874452535,Condado Tacos,Restaurant,42.2796259,-83.7438102,mexican,401 East Liberty Street
+node/5024950006,Coratti's Pizzeria,Restaurant,42.2777257,-83.742657,pizza,512 East William Street
+node/14078875803,CoreLife Eatery,Restaurant,42.2835754,-83.7813338,,205 North Maple Road
+node/14353063701,Cottage Inn Pizza,Restaurant,42.2452102,-83.7410665,pizza,2900 South State Street
+node/3014819390,Cottage Inn Pizza,Restaurant,42.2761275,-83.7783412,pizza,2301 West Stadium Boulevard
+way/256667358,Cottage Inn Pizza,Restaurant,42.2719923,-83.742129,pizza,546 Packard Street
+way/393535454,Cranbrook Park,Park,42.2486287,-83.7528157,,2700 South Main Street
+way/458841902,Crary Park,Park,42.2708843,-83.7248498,,1805 Washtenaw Avenue
+way/394236849,Creal Park,Park,42.2947575,-83.773269,,1500 Creal Crescent
+node/13958861405,Culantro,Restaurant,42.2831511,-83.7486366,peruvian,223 North Main Street
+node/10293854683,Curry On,Restaurant,42.303898,-83.7068947,indian,2711 Plymouth Road
+node/14227495037,Dalat,Restaurant,42.2528028,-83.7506586,vietnamese,2216 South Main Street
+node/3222093732,Deborah Gimbel Memorial Overlook,Viewpoint,42.2774168,-83.7240789,,
+node/11208835437,Decode,Attraction,42.2446755,-83.6968645,,
+way/459270428,Depot Park,Park,42.288766,-83.7471108,,808 Main Street
+node/6799621107,Desi Ruchulu,Restaurant,42.2447015,-83.6992477,indian,3022 Packard Road
+way/330177946,Detroit Street Filling Station,Restaurant,42.2833659,-83.7463164,american,300 Detroit Street
+way/458848401,Devonshire Park,Park,42.274126,-83.7020965,,2985 Devonshire Road
+way/651747617,Dicken Elementary PLANT Garden,Garden,42.2634657,-83.7768263,,
+way/393917966,Dicken Park,Park,42.2572961,-83.7777172,,1905 South Maple Road
+node/4396703021,Don Juan Mexican Bar & Grill,Restaurant,42.2722043,-83.7763013,mexican,2135 West Stadium Boulevard
+way/410977758,Douglas Park,Park,42.2711147,-83.7265652,,1700 Washtenaw Avenue
+way/458841937,Dr. Harold J. Lockett Park,Park,42.2585168,-83.7180838,,2250 Winchell Drive
+node/4837688325,Dunkin',Restaurant,42.2796639,-83.7471936,donut,201 East Liberty Street
+way/283124190,Earhart Park,Park,42.2845107,-83.6834372,,805 Earhart Road
+way/283124191,Earhart West Park,Park,42.2855622,-83.688868,,3603 Fox Hunt Drive
+node/3033183135,Earthen Jar,Restaurant,42.2791161,-83.7459393,indian,311 South Fifth Avenue
+node/11982476362,East Quad Dining Hall,Restaurant,42.2730908,-83.7351172,,701 East University Avenue
+node/11881265130,Eat Thai,Restaurant,42.2784829,-83.7488465,thai,332 South Main Street
+node/4787322461,Echelon Kitchen & Bar,Restaurant,42.2803706,-83.7487718,,200 South Main Street
+way/292343126,Eda U. Gerstacker Grove,Park,42.2920888,-83.7157561,,
+way/992586488,Edible Garden,Garden,42.2577214,-83.7632193,,
+way/460247754,Eisenhower Park,Park,42.2533166,-83.7725546,,2235 Scio Church Road
+node/2912189330,El Harissa Market Cafe,Restaurant,42.2955554,-83.7801205,"mediterranean, north african",1516 North Maple Road
+node/10293854684,El Limón,Restaurant,42.3037997,-83.7068912,"mexican, mediterranean",2709 Plymouth Road
+way/571124590,Elizabeth R. Dean Grove & Butterfly and Hummingbird Garden,Garden,42.2769865,-83.6972726,,
+way/330460329,Esch Park,Park,42.2481334,-83.7263465,,2705 Esch Avenue
+way/1330751931,Eula D. Marcks Garden,Garden,42.2793941,-83.7374167,,
+node/13958912941,Everest Sherpa,Restaurant,42.2460196,-83.7692466,"nepalese, tibetan, indian",2803 Oak Valley Drive
+node/11945643440,Evergreen,Restaurant,42.3037636,-83.7058163,chinese,2771 Plymouth Road
+way/468004162,Evergreen Downtown,Restaurant,42.2798262,-83.7503483,chinese,208 West Liberty Street
+way/394236850,Evergreen Park,Park,42.2868814,-83.7911747,,3100 Valley Drive
+node/2742714805,Fat Daddy's,Restaurant,42.2804787,-83.7434586,,411 East Washington Street
+way/334625289,Felch Park,Park,42.2807885,-83.7365969,,
+node/12329410630,Firehouse Subs,Restaurant,42.2548674,-83.6895257,sandwich,3500 Washtenaw Avenue
+way/1288443668,Fireside Café,Restaurant,42.2909219,-83.7176884,,
+node/6799621779,First Bite,Restaurant,42.2811548,-83.7486962,,108 South Main Street
+node/10798127691,First Watch,Restaurant,42.2423508,-83.7689559,"american, breakfast",3059 Oak Valley Drive
+way/368014065,Fleetwood Diner,Restaurant,42.2795074,-83.7500505,american,300 South Ashley Street
+way/459096094,Folkstone Park,Park,42.2948453,-83.6860231,,1500 North Folkstone Court
+way/345323634,Food Gatherers,Garden,42.3171899,-83.7267648,,
+way/283124189,Forsythe Park,Park,42.2695128,-83.7395682,,752 Packard Street
+way/394510222,Foxfire East Park,Park,42.3184007,-83.7137407,,3100 Foxway Drive
+node/4909268196,Frank's Restaurant,Restaurant,42.278256,-83.7421765,"american, diner",334 Maynard Street
+way/330459759,Frisinger Park,Park,42.2599735,-83.7349718,,1200 Woodbury Drive
+node/4787322460,Frita Batidos,Restaurant,42.2804063,-83.7493606,cuban,117 West Washington Street
+way/394161181,Fritz Park,Park,42.2698063,-83.7650364,,1450 Pauline Boulevard
+node/2873352845,Fueld,Restaurant,42.2473528,-83.7585912,,980A West Eisenhower Parkway
+relation/6794807,Fuller Park,Park,42.2883977,-83.7321143,,1519 Fuller Road
+way/458993128,Furstenberg Nature Area,Park,42.2799645,-83.7072235,,2626 Fuller Road
+way/218719815,Gallup Park,Park,42.2763741,-83.6935326,,3000 Fuller Road
+node/2040178562,Gandy Dancer,Restaurant,42.287186,-83.7416864,seafood,401 Depot Street
+relation/20273995,Garden Homes Park,Park,42.2971017,-83.7783023,,1800 Franklin Street
+way/546423991,Geddes Lake Picnic Park,Park,42.2825599,-83.6969063,,
+way/213212999,George Washington Park,Park,42.2726014,-83.7284437,,1590 Washtenaw Avenue
+node/10542046199,Ginger Deli,Restaurant,42.2796505,-83.7470879,vietnamese,203 East Liberty Street
+way/283124193,Glacier Highlands Park,Park,42.2928112,-83.6899223,,3600 Larchmont Drive
+node/5018488424,Godaiko,Restaurant,42.242337,-83.7696393,japanese,3105 Oak Valley Drive
+node/2760098978,Gratzi,Restaurant,42.278715,-83.7488315,italian,326 South Main Street
+relation/6782087,Graydon Park,Park,42.2620386,-83.7382762,,800 Rose Avenue
+way/459096100,Greenbrier Park,Park,42.2965208,-83.6862627,,3705 Frederick Drive
+way/631864441,Grewal Park,Park,42.2424764,-83.7719337,,2079 Waters Road
+way/1420080435,Grewal Park Community Garden,Garden,42.242837,-83.7722076,,
+node/2758567958,Grizzly Peak Brewing Company,Restaurant,42.2806364,-83.7496376,,120 West Washington Street
+node/13228399614,Haifa Falafel,Restaurant,42.2988136,-83.7210806,mediterranean,1721 Plymouth Road
+way/283124188,Hanover Square Park,Park,42.2747989,-83.7447381,,375 Packard Street
+node/12092597881,Happy Wok,Restaurant,42.2695815,-83.7723414,chinese,1916 West Stadium Boulevard
+node/6013267303,Heathdale Collection,Garden,42.2809547,-83.7237822,,
+node/12896035327,Heidelberg Restaurant,Restaurant,42.2828938,-83.7486484,"german, burger, sandwich",215 North Main Street
+node/4842861418,Hola Seoul,Restaurant,42.2787459,-83.7399654,"korean, mexican",715 North University Avenue
+way/441287578,Holiday's Restaurant,Restaurant,42.2724661,-83.7751603,american,2080 West Stadium Boulevard
+relation/20273996,Hollywood Park,Park,42.2932075,-83.7878302,,2900 Sequoia Parkway
+way/441361324,Hot Pot Chen,Restaurant,42.2750002,-83.7778723,chinese,2255 West Stadium Boulevard
+node/12588650443,Hummus Express,Restaurant,42.2446412,-83.7582123,mediterranean,865 West Eisenhower Parkway
+way/128652508,Hunt Park,Park,42.2917825,-83.7518079,,1035 Daniel Street
+way/27785691,Huron Highlands Park,Park,42.3078738,-83.7383705,,400 Skydale Drive
+node/9092417188,Iggy's Eggies,Restaurant,42.2794753,-83.7414803,"breakfast, american",611 East Liberty Street
+way/479357661,Ingalls Mall,Park,42.2794955,-83.738238,,
+way/458841904,Iroquois Park,Park,42.2595041,-83.7320028,,1404 Iroquois Place
+node/4992709780,Isalita,Restaurant,42.2795869,-83.744385,mexican,
+relation/6786374,Island Park,Park,42.2895955,-83.7296777,,1420 Island Drive
+node/14374208064,Izzy's Hoagie Shop,Restaurant,42.2697365,-83.7725071,,Stadium
+node/2760098986,Jamaican Jerk Pit,Restaurant,42.2790854,-83.7397637,"jamaican, caribbean",314 South Thayer Street
+node/3033183136,Jerusalem Garden,Restaurant,42.2793229,-83.7454359,jewish,314 East Liberty Street
+node/3077164780,Jet's Pizza,Restaurant,42.2983026,-83.7214542,pizza,1749 Plymouth Road
+node/5018488426,Jet's Pizza,Restaurant,42.2421225,-83.7699827,pizza,3127 Oak Valley Drive
+node/9403993530,Joe's Pizza,Restaurant,42.2752067,-83.7356682,pizza,1107 South University Avenue
+node/4935570686,Kanbu Sushi Downtown,Restaurant,42.2796485,-83.7466546,japanese,241 East Liberty Street
+node/4792172900,Kang's,Restaurant,42.2751505,-83.7323054,korean,1327 South University Avenue
+way/394236857,Kelly Park,Park,42.2944948,-83.7832564,,1219 Patricia Avenue
+way/154202607,Kelsey Museum of Archaeology,Museum,42.2767438,-83.741394,,434 South State Street
+way/453625329,Kempf House Museum,Museum,42.2789892,-83.7443865,,312 South Division Street
+way/394889907,Kilburn Park,Park,42.3194728,-83.6958082,,3115 Kilburn Park Circle
+node/3196332146,Kimchi Box,Restaurant,42.2984929,-83.7199378,korean,1771 Plymouth Road
+node/2874452533,Knight's Downtown Steakhouse,Restaurant,42.2792798,-83.7418419,,600 East Liberty Street
+way/339994751,Knight's Steakhouse,Restaurant,42.2850494,-83.7781232,steak house,2324 Dexter Avenue
+node/14256081702,Korner Kitchen,Restaurant,42.24552,-83.6978363,asian,3111 Packard Street
+node/5919368087,Kosmo's BopShop,Restaurant,42.2793366,-83.7500219,korean,308 South Ashley Street
+node/13551069049,La Serre,Restaurant,42.282858,-83.7358423,french,201 Glen Avenue
+node/9403993528,Lan City Noodle Bar,Restaurant,42.2751672,-83.7333239,"chinese, noodle",1235 South University Avenue
+way/393917969,Lansdowne Park,Park,42.2531704,-83.7584232,,601 Lans Way
+way/393917970,Las Vegas Park,Park,42.262632,-83.7704298,,1455 Las Vegas Drive
+way/393917971,Lawton Park,Park,42.2545913,-83.7651832,,2125 Mershon Drive
+node/14228005501,Le Dog La Soup,Restaurant,42.2792611,-83.7488091,,306 South Main Street
+way/394745584,Leslie Park,Park,42.3093396,-83.7294359,,2900 Leslie Park Circle
+way/223478907,Leslie Science & Nature Center,Park,42.3005301,-83.7297921,,1831 Traver Road
+node/8779519246,Levana Restaurant,Restaurant,42.2447282,-83.6973229,"mediterranean, shawarma",3148 Packard Road
+way/237174964,Liberty Plaza,Park,42.2792039,-83.7443857,,310 South Division Street
+way/459096069,Longshore Park,Park,42.2921924,-83.7430595,,405 Longshore Drive
+way/339360601,Los Amigos,Restaurant,42.2400657,-83.7403569,mexican,625 Hilton Boulevard
+node/3810661867,Lucky Kitchen,Restaurant,42.2983624,-83.7211673,chinese,1753 Plymouth Road
+way/319352939,Madras Masala,Restaurant,42.2571664,-83.7277534,indian,2016 Packard Street
+node/5173655311,Madras Masala Express,Restaurant,42.2907888,-83.7369507,indian,1143 Broadway Street
+node/3072665434,Maizie's,Restaurant,42.279008,-83.737422,,
+node/9099007295,Mama Satto,Restaurant,42.2787451,-83.7400547,"sushi, noodle",715 North University Avenue
+way/458679939,Manchester Park,Park,42.2586832,-83.7097899,,1900 Manchester Road
+node/4992709781,Mani Osteria and Bar,Restaurant,42.2795889,-83.7442348,italian,341 East Liberty Street
+node/13167771297,Mark's Midtown Coney Island,Restaurant,42.304258,-83.6910509,american,3586 Plymouth Road
+way/120885118,Mary Beth Doyle Park & Wetland Preserve,Park,42.2401843,-83.7089998,,3500 Birch Hollow Drive
+relation/20273991,Maryfield Wildwood Park,Park,42.2838876,-83.7681827,,1705 Linwood Avenue
+way/394161185,Maryfield Wildwood Park,Park,42.2828194,-83.7623333,,1705 Linwood Avenue
+node/13899986076,MD Bagel Fragel,Restaurant,42.254846,-83.6893697,bagel,3500 Washtenaw Avenue
+way/393917972,Meadowbrook Park,Park,42.2501755,-83.7636622,,2500 South Seventh Street
+node/11139240503,Mediterrano,Restaurant,42.2453693,-83.7409118,mediterranean,2900 South State Street
+node/2344584616,Mercy's at the Bell Tower,Restaurant,42.2791996,-83.7397427,international,300 South Thayer Street
+node/13970658549,MilkShake Factory,Restaurant,42.2785249,-83.7809468,"milkshake, chocolate",326 South Maple Road
+way/458672990,Mill Creek Park,Park,42.2421772,-83.7145228,,3000 Chelsea Circle
+node/5173655312,Miny's Mexican Restaurant,Restaurant,42.2907449,-83.7370357,mexican,1141 Broadway Street
+node/8058162855,Miss Kim,Restaurant,42.2846985,-83.7463989,,415 North Fifth Avenue
+node/3407105678,Mister Spots,Restaurant,42.2716111,-83.7407659,"regional, sandwich",808 South State Street
+way/376615043,Mitchell Field,Park,42.2856207,-83.7217275,,1900 Fuller Road
+way/394236858,Mixtwood Pomona Park,Park,42.2908269,-83.7621798,,655 Pauline Boulevard
+node/6946237529,Momo,Restaurant,42.2453422,-83.7589421,japanese,895 West Eisenhower Circle
+node/14062204309,Monahan's Seafood Market,Restaurant,42.2843842,-83.7463964,seafood,407 North Fifth Avenue
+node/13428810201,Mr. Yun's Tower Deli,Restaurant,42.2856649,-83.7176637,korean,2200 Fuller Court
+way/1020299959,Museum on Main Street,Museum,42.2851273,-83.7480297,,500 North Main Street
+way/393917973,Mushroom Park,Park,42.2580788,-83.7762744,,1800 Waltham Drive
+node/3062453855,Nagomi Sushi & Korean BBQ,Restaurant,42.2979507,-83.7229658,"japanese, sushi, noodle, korean, barbeque",1754 Plymouth Road
+way/482764060,Namaste Flavours,Restaurant,42.2776455,-83.7443717,indian,400 South Division Street
+way/192787288,Nelson Meade County Farm Park,Park,42.2555195,-83.7054098,,2230 Platt Road
+way/677357199,New Tubbs Park,Park,42.319869,-83.7926042,,
+node/4958401112,New York Pizza Depot,Restaurant,42.2779573,-83.7418479,pizza,605 East William Street
+relation/10391031,Nichols Arboretum,Park,42.2804756,-83.7191211,,1610 Washington Heights
+way/403512344,Nick's Original House of Pancakes,Restaurant,42.2426785,-83.7651863,"american, breakfast, pancake",3030 Lohr Circle
+way/193357104,Nickels Arcade,Attraction,42.278397,-83.7413946,,326 South State Street
+node/12710861334,No Thai!,Restaurant,42.2536809,-83.7522812,thai,2276 South Main Street
+node/3077164778,No Thai!,Restaurant,42.29843,-83.7214523,thai,1745 Plymouth Road
+node/3094750743,No Thai!,Restaurant,42.2746791,-83.7328925,thai,1300 South University Avenue
+way/466601186,No Thai!,Restaurant,42.2830273,-83.7467342,thai,226 North Fourth Avenue
+node/12806656093,No Thai! Delivery,Restaurant,42.2585754,-83.7380104,thai,1952 South Industrial Highway
+node/6388005293,Noodles & Company,Restaurant,42.2559936,-83.6880388,pasta,3601 Washtenaw Avenue
+node/749007099,Noodles & Company,Restaurant,42.2786287,-83.7409386,pasta,320 South State Street
+way/441361344,Noodles & Company,Restaurant,42.2748336,-83.7776493,pasta,2245 West Stadium Boulevard
+node/4908018723,Noori Chicken,Restaurant,42.2751514,-83.7324922,korean,1317 South University Avenue
+way/301842048,North Main Park,Park,42.2864476,-83.7475789,,604 North Main Street
+node/11982486335,North Quad Dining Hall,Restaurant,42.2805531,-83.7399009,,105 South State Street
+node/10042832017,Northeast Tower (Tisch),Attraction,42.2665254,-83.7475468,,
+node/1563352123,Northside Grill,Restaurant,42.2894223,-83.7392541,american,
+way/459096071,Northside Park,Park,42.2987108,-83.7356468,,809 Taylor Street
+node/10042811416,Northwest Tower (Ross),Attraction,42.2664969,-83.7499387,,
+node/13900128953,Nothing Bundt Cakes,Restaurant,42.2549448,-83.6901677,,3500 Washtenaw Avenue
+way/407590396,Olga's Kitchen,Restaurant,42.2545798,-83.6882126,greek,3500 Washtenaw Avenue
+node/1280307458,Olive Garden,Restaurant,42.2445716,-83.7417536,italian,
+way/284757809,Olson Park,Park,42.318519,-83.7309532,,1505 Dhu Varren Road
+way/27785567,Onder Park,Park,42.3056307,-83.7422043,,295 Brookside Drive
+node/4938377851,One Bowl,Restaurant,42.2747214,-83.7332916,asian,1220 South University Avenue
+node/5018488433,Outback Steakhouse,Restaurant,42.2414911,-83.77044,"american, steak",3173 Oak Valley Drive
+way/340028220,P.F. Chang's,Restaurant,42.2414569,-83.7451707,asian,720 Briarwood Circle
+node/4787322482,Pacific Rim,Restaurant,42.2797217,-83.7493847,asian,114 West Liberty Street
+way/385619019,Paesano Restaurant - Wine Bar,Restaurant,42.2563028,-83.6912083,italian,3411 Washtenaw Avenue
+node/11945514673,Palace Tang,Restaurant,42.2983548,-83.7195935,"chinese, sichuanese",1771 Plymouth Road
+node/2760098973,Palio,Restaurant,42.2782782,-83.7484439,italian,347 South Main Street
+way/457786053,Palm Palace,Restaurant,42.253266,-83.681309,turkish,2370 Carpenter Road
+way/1001275491,Palmer House,Attraction,42.2785777,-83.7157432,,227 Orchard Hills Drive
+node/4802256328,Pancheros Mexican Grill,Restaurant,42.2749006,-83.734263,mexican,1208 South University Avenue
+node/4947845980,Pancheros Mexican Grill,Restaurant,42.240584,-83.7691223,mexican,3155 Ann Arbor-Saline Road
+node/3465693328,Panda House,Restaurant,42.284467,-83.7833408,chinese,229 North Maple Road
+node/8779519257,Panda Korean & Chinese Foods,Restaurant,42.2447451,-83.6993041,"chinese, korean",3020 Packard Road
+node/12710859075,Pangong Tea,Restaurant,42.2538355,-83.7521025,,
+node/748967871,Paris Bahn Mi,Restaurant,42.2779681,-83.7415522,vietnamese,609 East William Street
+way/316101408,Peony Garden,Garden,42.2811175,-83.7255728,,
+node/4787322483,Peridot,Restaurant,42.2797207,-83.749458,"vietnamese, french",118 West Liberty Street
+node/4438533907,Pilar’s Tamales,Restaurant,42.2736938,-83.7775554,latin american,2261 West Liberty Street
+way/1278920663,Pita Express,Restaurant,42.2404991,-83.7479857,mediterranean,454 Briarwood Circle
+node/748964467,Pita Kabob Grill,Restaurant,42.2779705,-83.741119,,619 East William Street
+node/13899768716,Pita King,Restaurant,42.2588939,-83.7124511,mediterranean,2412 East Stadium Boulevard
+way/407478995,Pittsview Park,Park,42.2447539,-83.6921621,,3050 Pittsview Drive
+node/3407102034,Pizza Bob's,Restaurant,42.2717595,-83.7407993,pizza,800 South State Street
+node/4856507603,Pizza Cat Max,Restaurant,42.2709139,-83.7408422,pizza,640 Packard Street
+node/11061643006,Pizza House,Restaurant,42.2741851,-83.7347942,,618 Church St
+node/5323881253,Pizza Pazza,Restaurant,42.2845451,-83.7464035,pizza,407 North Fifth Avenue
+way/394510227,Placid Way Park,Park,42.3144004,-83.7162456,,2399 Placid Way
+node/5173655315,Plate Sushi & Chicken,Restaurant,42.2905957,-83.737354,"japanese, chicken",1133 Broadway Street
+relation/6786373,Plymouth Parkway Park,Park,42.2922794,-83.7358414,,1100 Plymouth Road
+node/13900140967,POKE FISH,Restaurant,42.2548897,-83.6897425,sushi,3500 Washtenaw Avenue
+node/9099124100,Poke Poke Sushi Unrolled,Restaurant,42.2788835,-83.7409466,"sushi, poke",312 South State Street
+way/1086843674,Pollinator Garden,Garden,42.2581967,-83.7627027,,
+way/458841900,Postman's Rest Park,Park,42.2698205,-83.7228614,,1842 Vinewood Boulevard
+node/2742771145,Potbelly's Sandwich Shop,Restaurant,42.2792452,-83.7409521,sandwich,300 South State Street
+node/4787322469,Pretzel Bell,Restaurant,42.2797286,-83.7487993,american,226 South Main Street
+way/102721993,Project Grow Gardens,Garden,42.3012071,-83.7292073,,
+node/12710853121,Qdoba,Restaurant,42.2538614,-83.7520698,,
+node/13278314715,RamenYa,Restaurant,42.2404221,-83.7464358,japanese,
+way/468944450,Ray's Red Hots,Restaurant,42.2739792,-83.7355467,hot dog,629 East University Avenue
+node/695043656,Real Seafood Company,Restaurant,42.2783675,-83.7483939,seafood,341 South Main Street
+node/4945806631,Red Hawk Bar and Grill,Restaurant,42.2787669,-83.7409497,american,316 South State Street
+node/2041276586,Red Lobster,Restaurant,42.2514747,-83.6814073,seafood,
+way/288233309,Red Robin,Restaurant,42.2416617,-83.7402881,burger,Briarwood Circle
+way/458672972,Redwood Park,Park,42.2423759,-83.6994846,,3055 Redwood Avenue
+node/4792172899,Revive,Restaurant,42.2742842,-83.7355965,sandwich,
+node/11619324038,Ricewood,Restaurant,42.2577975,-83.7280605,barbecue,1928 Packard Street
+node/13877580401,Ricewood,Restaurant,42.284067,-83.7816365,barbecue,245 North Maple Road
+node/4908018724,Rich J C,Restaurant,42.2751505,-83.7326202,,1313 South University Avenue
+relation/6794808,Riverside Park,Park,42.287524,-83.7367656,,100 Canal Street
+node/4781784135,Rod's Diner,Restaurant,42.2715227,-83.7407632,,812 South State Street
+node/4854334147,Roeda Studio,Gallery,42.2789256,-83.7484484,,319 South Main Street
+way/120885120,Rose Park,Park,42.2435533,-83.7119498,,2670 Packard Road
+node/3064334653,Sadako,Restaurant,42.275155,-83.732429,japanese,1321 South University Avenue
+node/3064374713,Saica,Restaurant,42.2987514,-83.7216415,"japanese, sushi",1733 Plymouth Road
+node/9092417186,Saigon Kitchen & Bar,Restaurant,42.279514,-83.7423122,vietnamese,521 East Liberty Street
+way/1278920672,Sareka Unique,Gallery,42.2405812,-83.7482992,,488 Briarwood Circle
+node/5788925521,Satchel's BBQ,Restaurant,42.2578889,-83.699121,barbecue,3035 Washtenaw Avenue
+node/2742714786,Sava's,Restaurant,42.2796696,-83.7410006,american,216 South State Street
+way/242972341,Scheffler Park,Park,42.2518755,-83.6985164,,3145 Edgewood Drive
+way/459270430,Sculpture Plaza,Park,42.2829991,-83.7469272,,230 North Fourth Avenue
+way/339688811,Seoul Garden,Restaurant,42.2422043,-83.733998,"korean, japanese",3125 Boardwalk Drive
+node/4395585357,Seva,Restaurant,42.2796996,-83.7827012,,2541 Jackson Avenue
+node/2760098967,Shalimar,Restaurant,42.2792743,-83.7484555,indian,307 South Main Street
+node/14407764293,Shawarma Shop & Bakery,Restaurant,42.2445774,-83.7375364,middle eastern,
+node/12588785338,Siam Square,Restaurant,42.2448822,-83.7588584,thai,883 West Eisenhower Parkway
+node/9014708210,Side Biscuit,Restaurant,42.2652529,-83.7347474,chicken,1232 Packard Street
+node/6190446525,Slows Bar BQ,Restaurant,42.2805464,-83.746934,barbecue,207 East Washington Street
+node/2874452534,Slurping Turtle,Restaurant,42.2792719,-83.7416011,"japanese, ramen",608 East Liberty Street
+way/393917975,South Maple Park,Park,42.2718155,-83.7829945,,2655 West Liberty Street
+node/11982505591,South Quad Dining Hall,Restaurant,42.273841,-83.7422636,,600 East Madison Street
+way/458841890,South University Park,Park,42.2753527,-83.72953,,1505 South University Avenue
+node/10042832018,Southeast Tower,Attraction,42.2652383,-83.7475175,,
+node/10042832019,Southwest Tower (Levine),Attraction,42.2652303,-83.7499685,,
+node/12545051768,Spencer,Restaurant,42.2796871,-83.7478877,,113 East Liberty Street
+way/453625321,Spiedo,Restaurant,42.2791945,-83.7459007,mediterranean,307 South Fifth Avenue
+node/7009807552,Star’s Cafe,Restaurant,42.2798556,-83.7827093,middle eastern,2575 Jackson Avenue
+way/458841951,Stone School Park,Park,42.2461861,-83.7212933,,2900 Stone School Road
+relation/21216192,Sugarbush Park,Park,42.3140173,-83.6967419,,3050 Green Road
+way/584739535,Sundial Park,Park,42.3158953,-83.6819245,,
+node/12950231632,Sunset Point,Attraction,42.3017111,-83.7304312,,
+relation/6779572,Sylvan Park,Park,42.2500707,-83.6873297,,3670 Margaret Drive
+way/441287594,Taco King,Restaurant,42.2737312,-83.7771572,mexican,2231 West Liberty Street
+node/14244085404,Tacos El Panda,Restaurant,42.2542861,-83.680542,mexican,4005 Washtenaw Avenue
+node/9018638843,TAQ Taqueria Restaurant & Bar,Restaurant,42.2794328,-83.7475815,mexican,120 East Liberty Street
+node/2344584614,Taste of India Suvai,Restaurant,42.2796789,-83.740664,indian,217 South State Street
+way/1560234025,Taylor Triangle,Park,42.2665524,-83.7159482,,2164 Melrose Road
+way/340028219,Texas de Brazil,Restaurant,42.2410406,-83.7453744,steak house,760 Briarwood Circle
+way/549989961,Texas Roadhouse,Restaurant,42.2416556,-83.7676098,steak house,3133 Ann Arbor-Saline Road
+node/2760098974,The Black Pearl,Restaurant,42.2794195,-83.7487949,seafood,302 South Main Street
+node/4854332819,The Chop House,Restaurant,42.2788284,-83.7488471,steak house,322 South Main Street
+way/176847689,The Diag,Park,42.2770914,-83.7380092,,913 South University Avenue
+node/2344584598,The Earle,Restaurant,42.2804201,-83.7494254,"italian, french",121 West Washington Street
+way/329397130,The Hen on the Fly,Restaurant,42.2585926,-83.7286562,"american, breakfast, brunch",1906 Packard Street
+node/2760098970,The Jagged Fork,Restaurant,42.2774895,-83.7489299,breakfast,414 South Main Street
+node/4934264074,The Little Store,Restaurant,42.277726,-83.7493048,american,402 South Main Street
+node/6988552360,The Lunch Room Bakery & Cafe,Restaurant,42.2855644,-83.7176666,"american, bagel, breakfast, coffee shop, sandwich",2200 Fuller Court
+way/458841947,The Ponds Park,Park,42.2509643,-83.7201051,,2680 Emerald Avenue
+node/2344584607,The Ravens Club,Restaurant,42.2801125,-83.7483445,,207 South Main Street
+node/14363818775,The Seoul,Restaurant,42.2792491,-83.7410079,korean,602 East Liberty Street
+node/14106120636,The Stubborn Brother,Restaurant,42.2777585,-83.7484391,pizza,
+way/249660517,The Wave Field,Park,42.2931837,-83.711619,,
+node/4787322484,The West End Grill,Restaurant,42.2797232,-83.7495168,american,120 West Liberty Street
+node/2887264864,Tianchu Restaurant,Restaurant,42.2779834,-83.7412936,chinese,613 East William Street
+node/1023694336,Tios Mexican Cafe,Restaurant,42.2795299,-83.7433811,mexican,401 East Liberty Street
+node/6221144287,TK WU,Restaurant,42.2792907,-83.7425803,chinese,510 East Liberty Street
+node/2742714802,Tomukun Korean BBQ / Noodle Bar,Restaurant,42.2795276,-83.7427536,asian,505 East Liberty Street
+node/2344584615,Totoro Sushi,Restaurant,42.2797676,-83.7406633,japanese,215 South State Street
+way/1210194304,Townes on the Green Community Park,Park,42.2426118,-83.7732682,,
+way/468829386,Triangle Park,Park,42.2700976,-83.7358628,,
+way/394745587,Tuebingen Park,Park,42.3088556,-83.7187397,,2505 Tuebingen Parkway
+node/5260245717,Umi Sushi,Restaurant,42.3050293,-83.6947199,"asian, sushi, korean",3393 Plymouth Road
+node/10268450829,Union Rec,Restaurant,42.274573,-83.7482167,american,545 South Main Street
+way/154202613,University of Michigan Museum of Art,Museum,42.2755859,-83.7397763,,525 South State Street
+node/7121895104,University of Michigan Museum of Natural History,Museum,42.2788567,-83.7342551,,1105 North University Avenue
+way/328499868,Venue by 4M,Restaurant,42.2597479,-83.7365753,,1919 South Industrial Highway
+way/215582332,Veterans Memorial Park,Park,42.2829715,-83.7779991,,2150 Jackson Avenue
+node/3462220409,Village Kitchen,Restaurant,42.2840879,-83.7813678,american,241 North Maple Road
+node/4919630435,Vinology,Restaurant,42.2810378,-83.7487121,american,110 South Main Street
+way/394161186,Virginia Park,Park,42.2771788,-83.7676588,,500 Virginia Avenue
+way/393917976,Ward Park,Park,42.2478717,-83.7459348,,250 West Oakbrook Drive
+way/387931217,Waterworks Park,Park,42.2796324,-83.7591855,,275 Eighth Street
+relation/5720987,Waymarket Park,Park,42.2414581,-83.7534369,,300 Waymarket
+node/5876689815,Weber's Restaurant,Restaurant,42.2844561,-83.7919146,steak house,3050 Jackson Avenue
+way/394236861,Wellington Park,Park,42.2873297,-83.7725899,,500 Bruce Street
+way/193802646,West Park,Park,42.283497,-83.7560328,,215 Chapin Street
+way/218801807,Wheeler Park,Park,42.2878434,-83.7453885,,200 Depot Street
+way/1194480314,White Oak Park,Park,42.310915,-83.771705,,2665 White Oak Drive
+way/225432211,Windemere Park,Park,42.2902416,-83.6871382,,3725 Windemere Drive
+way/394161187,Winewood Thaler Park,Park,42.2766229,-83.7749056,,2105 Winewood Avenue
+way/328697514,Woodbury Park,Park,42.2568029,-83.731207,,1400 Astor Avenue
+node/6203679051,WSG Gallery,Gallery,42.2792948,-83.7488028,,
+way/388051698,Wurster Park,Park,42.2727039,-83.7544446,,525 West Madison Street
+node/2758425149,Yotsuba,Restaurant,42.2551388,-83.6811116,"japanese, sushi",2222 Hogback Road
+node/5367233598,Zamaan Cafe,Restaurant,42.3042995,-83.6911954,middle eastern,3580 Plymouth Road
+node/12552300476,Zingerman's Deli,Restaurant,42.2846981,-83.7451513,regional,422 Detroit Street
+way/404262092,Zingerman's Roadhouse,Restaurant,42.2800087,-83.7810303,american,2501 Jackson Avenue
+node/3908804460,Zola Bistro,Restaurant,42.2570725,-83.699156,mediterranean,3030 Washtenaw Avenue
