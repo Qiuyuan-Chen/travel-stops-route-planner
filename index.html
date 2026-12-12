@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f1">
+  <title>Ann Arbor day planner · Travel Stops and Route Planner</title>
+  <meta name="description" content="Explore Ann Arbor, build an itinerary and compare two ways to order your stops.">
+  <link rel="icon" href="web/mark.svg">
+  <link rel="stylesheet" href="web/planner.css">
+  <script defer src="web/planner.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#planner"><img src="web/mark.svg" alt="" width="43" height="43">Ann Arbor day planner</a>
+      <nav aria-label="Project views">
+        <a href="#planner">Plan a trip</a>
+        <a href="#compare">Compare routes</a>
+        <a href="#test">Test the claim</a>
+      </nav>
+      <a class="github" href="https://github.com/Qiuyuan-Chen/travel-stops-route-planner" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <div id="loading" class="panel" role="status">
+      <h1>Loading the Ann Arbor map</h1>
+      <p>Starting Python and opening the place catalog. The first visit can take a few seconds.</p>
+      <progress aria-label="Starting the planner"></progress>
+      <noscript>JavaScript is required. You can also run the project from GitHub.</noscript>
+    </div>
+    <div id="problem" class="panel" role="alert" hidden>
+      <h1>Unable to load the planner</h1>
+      <p>Check your connection and allow the Python runtime from cdn.jsdelivr.net, then reload the page.</p>
+      <button id="retry">Reload</button>
+    </div>
+    <section id="planner" hidden>
+      <div class="planner-grid">
+        <aside class="panel">
+          <div class="heading">
+            <h1>Find a stop</h1>
+            <span id="count" class="tag"></span>
+          </div>
+          <label for="query">Name or cuisine</label>
+          <input type="search" id="query" placeholder="Try ramen, pizza or museum" autocomplete="off">
+          <label for="category">Category</label>
+          <select id="category"><option>All</option></select>
+          <label for="results" id="matches">Matches</label>
+          <select id="results"></select>
+          <p id="empty" hidden>No matches. Try another name or choose All.</p>
+          <div id="selection">
+            <div class="detail">
+              <div class="eyebrow" id="type"></div>
+              <h2 id="name"></h2>
+              <div id="address"></div>
+              <div class="small" id="coords"></div>
+              <a id="source" target="_blank" rel="noopener">View on OpenStreetMap ↗</a>
+            </div>
+            <button class="primary" id="add">+ Add to trip</button>
+          </div>
+          <div class="controls">
+            <label for="start">Start at</label>
+            <select id="start"></select>
+            <div class="split">
+              <button id="example">Load example</button>
+              <button id="clear">Clear trip</button>
+            </div>
+          </div>
+        </aside>
+        <article class="panel trip">
+          <div class="heading">
+            <h1>Your itinerary <span id="stopCount"></span></h1>
+            <button id="download" class="text-btn">
+              <svg aria-hidden="true" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download trip
+            </button>
+          </div>
+          <div id="methods" class="split" role="group" aria-label="Route method"></div>
+          <p id="insight" role="status"></p>
+          <div class="map" id="map">
+            <canvas id="routeMap" width="1560" height="552" aria-label="Route map with numbered places"></canvas>
+            <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>
+          </div>
+          <div class="legend small"><span>One way · Straight-line estimates</span><span>Distance from last stop</span></div>
+          <ol id="stops"></ol>
+        </article>
+      </div>
+    </section>
+    <section id="compare" hidden>
+      <div class="heading">
+        <h1>Compare routes</h1>
+        <button class="example">Load example</button>
+      </div>
+      <p id="comparison"></p>
+      <div class="split" id="pair"></div>
+      <div class="panel scale">
+        <div>
+          <h2>What happens as the trip grows?</h2>
+          <label for="size">Stops including the start <output id="sizeLabel" for="size"></output></label>
+          <input id="size" type="range" min="2" max="15" step="1" value="9">
+        </div>
+        <div><strong id="orders"></strong>possible orders <span>(n − 1)!</span></div>
+        <div><strong id="checks"></strong>greedy distance checks <span>n(n − 1) / 2</span></div>
+      </div>
+      <p class="small">The slider calculates work counts. The planner checks every order through nine stops and uses nearest neighbor alone for longer trips. <a href="https://github.com/Qiuyuan-Chen/travel-stops-route-planner/blob/main/SPEC.md" target="_blank" rel="noopener">See measured times ↗</a></p>
+    </section>
+    <section id="test" hidden>
+      <div class="heading">
+        <h1>Test the shortest-route claim</h1>
+        <a href="https://github.com/Qiuyuan-Chen/travel-stops-route-planner/blob/main/SPEC.md#4-falsification-line" target="_blank" rel="noopener">SPEC.md ↗</a>
+      </div>
+      <div class="claim">
+        <div class="eyebrow">SPEC.md · 4. Falsification line</div>
+        <blockquote id="claim"></blockquote>
+      </div>
+      <div class="proof">
+        <div class="codebox">
+          <a href="https://github.com/Qiuyuan-Chen/travel-stops-route-planner/blob/main/tests/test_routes.py" target="_blank" rel="noopener">tests/test_routes.py ↗</a>
+          <pre id="code"></pre>
+        </div>
+        <article class="panel run">
+          <h2>The greedy trap</h2>
+          <p>Both routes visit all four stops. Only one has the shortest total length.</p>
+          <div class="testpaths"><div>Exact <b>A → C → B → D</b> 778 m</div><div>Greedy <b>A → B → D → C</b> 889 m</div></div>
+          <button class="primary" id="run">▶ &nbsp; Run test</button>
+          <pre id="output" role="status">Run test_greedy_trap with pytest in this browser.</pre>
+        </article>
+      </div>
+      <p><b>One limitation.</b> A straight line between two stops might cross a river where there is no bridge. The shortest order here might take longer to walk.</p>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>Qiuyuan Chen &nbsp; / &nbsp; SI 507</span>
+    <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">Data © OpenStreetMap contributors</a>
+    <a href="https://github.com/Qiuyuan-Chen/travel-stops-route-planner#readme" target="_blank" rel="noopener">README</a>
+    <a href="https://github.com/Qiuyuan-Chen/travel-stops-route-planner/blob/main/SPEC.md" target="_blank" rel="noopener">SPEC</a>
+    <a href="https://github.com/Qiuyuan-Chen/travel-stops-route-planner/blob/main/AI_LOG.md" target="_blank" rel="noopener">AI log</a>
+  </footer>
+</body>
+</html>

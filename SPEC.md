@@ -11,9 +11,11 @@ Help someone plan one day in the Ann Arbor area. The user gives a search term, a
 
 The estimate ignores streets, entrances, traffic, opening hours and access restrictions. A line across a river does not imply a crossing. Nearby markers can overlap, so the numbered list is the reference for visit order.
 
+The local Streamlit app and the public browser version share the catalog, Python search and route solvers. The browser version also compares routes side by side and runs the four-stop test on demand. Its slider shows theoretical operation counts, separate from the measured times in Section 3.
+
 ## 2. Data contract
 
-Both inputs come from [OpenStreetMap](https://www.openstreetmap.org/copyright) through the [Overpass interpreter](https://overpass-api.de/api/interpreter). The project includes the processed data, both queries and [the preparation script](prepare_data.py). The app has no live data dependency. Each download must be JSON with a nonempty `elements` array and an `osm3s.timestamp_osm_base`. A response with an error remark is rejected. Tags are assumed to be strings. The snapshot is a rectangle around the city, so it can include places outside city limits and omit others.
+Both inputs come from [OpenStreetMap](https://www.openstreetmap.org/copyright) through the [Overpass interpreter](https://overpass-api.de/api/interpreter). The project includes the processed data, both queries and [the preparation script](prepare_data.py). Neither version requests live map data. The browser version needs network access to load the project files and the Pyodide runtime. Each Overpass download must be JSON with a nonempty `elements` array and an `osm3s.timestamp_osm_base`. A response with an error remark is rejected. Tags are assumed to be strings. The snapshot is a rectangle around the city, so it can include places outside city limits and omit others.
 
 **Places.** The [place query](data/places.overpassql) returned 388 elements on 2026-12-12 at 22:10:06 UTC. Use `type/id` as a string key so a node and a way can share a numeric ID. Take node `lat` and `lon` directly. For ways and relations use the [bounding-box center](https://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL#out), which can fall outside a polygon. Reject unsupported types, missing IDs, blank names, missing or nonnumeric coordinates, and points outside 42.240–42.320° N and 83.680–83.800° W, inclusive.
 

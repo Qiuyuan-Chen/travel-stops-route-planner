@@ -2,11 +2,19 @@
 
 Qiuyuan Chen · SI 507 · Fall 2026 · Lab 005
 
+**[Open the interactive day planner](https://qiuyuan-chen.github.io/travel-stops-route-planner/)** · [Compare routes](https://qiuyuan-chen.github.io/travel-stops-route-planner/#compare) · [Run the four-stop test](https://qiuyuan-chen.github.io/travel-stops-route-planner/#test)
+
 Which stop should come after the Ann Arbor Hands-On Museum? In the five-stop example, Zingerman's Deli is 24 meters closer to the museum than the Art Center. Going to the Art Center first still saves **230 meters** over the whole trip.
 
-This Streamlit app lets you explore 384 places around Ann Arbor, choose a start and compare two visiting orders. The distances are coordinate estimates. The map shows the order of visits and cannot give turn-by-turn directions.
+Explore 384 places around Ann Arbor, choose a start and compare two visiting orders. The distances are coordinate estimates. The map shows the order of visits and cannot give turn-by-turn directions.
 
-## Run the project
+## Open in a browser
+
+The public site uses [Pyodide](https://pyodide.org/en/0.27.7/usage/webworker.html) to run [places.py](places.py) and [routes.py](routes.py) in your browser. No account or local install is required. Allow a few seconds for the first load. The page needs an internet connection to load Python and pytest from jsDelivr. Search terms and saved stops stay in your tab.
+
+Use **Compare routes** to see the same stops side by side. The slider shows how the amount of work grows. **Test the claim** displays the last section of SPEC.md and the relevant source from [test_routes.py](tests/test_routes.py). **Run test** executes that one test with pytest in the browser. Use the local commands below for the complete suite and the Streamlit interface.
+
+## Run the project locally
 
 Use Python 3.11–3.13. I tested the project with Python 3.13.7. Run these commands in a terminal on macOS or Linux with access to the repository.
 
