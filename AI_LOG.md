@@ -23,3 +23,11 @@ During testing, Codex replaced the route selector with radio buttons because the
 ## 2026-12-12 · Public link and interactive demo · Codex
 
 I asked Codex to make the repository public and provide a link that the teaching team could open and that I could use to record my demonstration. Codex added the GitHub Pages interface, including the map, side-by-side comparison and a button to run the falsification test. I kept the local Streamlit app for offline use. The web interface uses Pyodide to reuse the Python search and route methods so that both versions use the same rules. Codex checked the public clone and exercised the browser interface, including an actual pytest run.
+
+## 2026-12-12 · Demo recording and narration outline · Codex
+
+I asked Codex to record the public planner and draft a timed English script. I used the screen recording and followed the outline when I recorded my own narration. The ramen search shows how the planner matches a place by cuisine. The five-stop example shows why choosing the nearest stop first can make the whole trip longer. I kept the four-stop test in the demo so viewers can see the specific condition that would disprove the shortest-route claim.
+
+## 2026-12-12 · Final checks · Codex
+
+I asked Codex to review my narrated video and check the submission against the final instructions. I kept my original recording because the explanation and the test result were clear. Codex cloned the public repository into an empty folder, installed the dependencies, loaded all 384 places and ran the 31 tests. It also checked the local Streamlit app and the public demo. A separate run that replaced exhaustive search with nearest neighbor in memory failed the four-stop test as expected. These checks required no changes to the algorithms.
